@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+#colorBox {
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.5em;
+    text-transform: capitalize;
+    padding: 15px;
+    border: 2px solid;
+    border-radius: 10px;
+    width: 550px;
+    margin-top: 160px;
+}
+
+button {
+    font-size: 1.75rem;
+    background-color: #7badd8;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button:active {
+    background-color: #4416ae;
+    color: #7badd8;
+}
